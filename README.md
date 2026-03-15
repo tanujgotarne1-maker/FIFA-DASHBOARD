@@ -34,4 +34,5 @@ Enables data-driven decision-making for sports analysts and researchers
 Demonstrates how data visualization can transform raw sports data into meaningful insights
 
 7. Screenshots and demo
-example 1.
+https://github.com/tanujgotarne1-maker/FIFA-DASHBOARD/blob/main/Power%20BI%20Dashboard%201.png
+https://github.com/tanujgotarne1-maker/FIFA-DASHBOARD/blob/main/Power%20Bi%20Dashboard%202.png
